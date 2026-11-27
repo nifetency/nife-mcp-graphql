@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "graphql-mcp-server"
-version = "1.0.2"
+version = "1.0.3"
 description = "Dynamic MCP server that auto-generates tools from any GraphQL API schema"
 readme = "README.md"
 license = { file = "LICENSE" }
