@@ -1,5 +1,7 @@
 # GraphQL MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-nifetency-nife-mcp-graphql-63a4ceb9/badge.svg)](https://www.tensorblock.co/mcp/servers/github-nifetency-nife-mcp-graphql-63a4ceb9)
+
 ![Python](https://img.shields.io/badge/python-3.11+-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![MCP](https://img.shields.io/badge/MCP-compatible-purple)
